@@ -1,2 +1,2 @@
 # AFS_Easydocs
-A simple mod to make all of Aftershock's Autodocs safe. This is mostly if you want to play the 'High Tech, Low Life' scenario with a safe autodoc instead of a salvaged one, since the salvaged one still requires you to have a high Medical skill in order to safely remove / install bionics (like Bionic Monster or Bionic Operator).
+A simple mod to make all of Aftershock's Autodocs safe. Originally, this was mostly if you wanted to play the 'High Tech, Low Life' scenario with a safe autodoc instead of a salvaged one, since the salvaged one still required you to have a high Medical skill in order to safely remove / install bionics (like Bionic Monster or Bionic Operator). Now applies the bonus to just normal autodocs as the rest have been deprecated.
